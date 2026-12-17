@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Python
+*.pyc
+__pycache__/
+venv/
+env/
+
+# Django
+db.sqlite3
+/media/
+/static/
+
+# Logs
+*.log
